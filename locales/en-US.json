@@ -103,7 +103,12 @@
       "purge": "Deletes multiple messages at once (cleanup time)",
       "music": "Handles music playback",
       "tags": "The main tags command. Check the help page for more info: https://gabe.net/help.html",
-      "ship": "Find out how compatible two people are (Gabe's love calculator)"
+      "ship": "Find out how compatible two people are (Gabe's love calculator)",
+      "rizz": "Generate pickup lines (Gabe's rizz factory)",
+      "touchgrass": "Calculate how long since someone touched grass (Gabe's outdoor metrics)",
+      "ratio": "Attempt to ratio someone (Gabe's Twitter simulator)",
+      "coinflip": "Flip a coin (Gabe's RNG, chaos mode available)",
+      "based": "Check someone's based/cringe ratio (Gabe's opinion tracker)"
     },
     "flagNames": {
       "8ball": {
