@@ -149,3 +149,7 @@ dist/
 
 # GitHub workflows, templates, etc
 **/.github
+
+# Ignore gitignore
+.gitignore 
+# Goodbye young one 
